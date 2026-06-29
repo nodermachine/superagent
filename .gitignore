@@ -1,0 +1,11 @@
+node_modules/
+.env
+sessions/
+.cache/
+.claude/
+.qoder/
+*.log
+.DS_Store
+.npmrc
+.self-test-pending.json
+*.tgz

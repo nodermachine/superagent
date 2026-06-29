@@ -1,0 +1,43 @@
+{
+  "name": "superagent-ai-agent",
+  "version": "0.1.1",
+  "description": "A local AI Agent powered by Claude SDK with Plan-Execute-Reflect architecture. Zero-build, browser-ready.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "superagent": "bin/superagent.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "agent-config.json",
+    "agent-persona.md",
+    ".env.example"
+  ],
+  "scripts": {
+    "start": "node --env-file=.env src/server.js",
+    "postinstall": "node bin/postinstall.js"
+  },
+  "keywords": [
+    "ai-agent",
+    "claude",
+    "local-agent",
+    "plan-execute-reflect",
+    "ai-assistant",
+    "cli"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+ssh://git@github.com/nodermachine/superagent.git"
+  },
+  "homepage": "https://github.com/nodermachine/superagent",
+  "dependencies": {
+    "@anthropic-ai/claude-agent-sdk": "^0.3.159",
+    "express": "^4.19.2",
+    "marked": "^18.0.4",
+    "playwright": "^1.60.0"
+  }
+}
